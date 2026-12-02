@@ -27,9 +27,9 @@ em,i{font-style:italic}
 
 /* header */
 .top{border-bottom:2px dotted var(--ink)}
-.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding-top:22px;padding-bottom:18px}
-.brand{display:flex;align-items:center;gap:16px;text-decoration:none}
-.brand svg{width:92px;height:auto}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr) max-content max-content;align-items:center;gap:clamp(10px,1.25vw,18px);padding-top:22px;padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:clamp(8px,1vw,16px);min-width:0;text-decoration:none}
+.brand svg{width:clamp(64px,6.4vw,92px);height:auto;flex:none}
 .brand span{font-family:var(--display);font-size:12px;letter-spacing:.24em;text-transform:uppercase;line-height:1.5}
 .nav{display:flex;gap:clamp(16px,3vw,36px);font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
 .nav a{text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}
@@ -39,8 +39,10 @@ em,i{font-style:italic}
 /* hero */
 .hero{position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;padding-top:clamp(40px,7vw,88px);padding-bottom:clamp(40px,7vw,88px)}
+.hero .wrap > div{container-type:inline-size}
 .kicker{font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--crimson);margin-bottom:22px}
 h1{font-family:var(--display);font-weight:700;font-size:clamp(38px,5vw,68px);line-height:.95;letter-spacing:-.01em;text-transform:uppercase}
+.hero h1{font-size:min(clamp(2.375rem,5vw,4.25rem),10cqi);line-height:1.08}
 h1 span{color:var(--crimson)}
 .lede{font-size:clamp(19px,1.4vw + 12px,23px);line-height:1.5;margin-top:32px;max-width:34em}
 .hero figure img{width:100%}
@@ -103,17 +105,17 @@ h3{font-family:var(--display);font-weight:700;font-size:clamp(22px,2vw,28px);lin
 .contact-routes .em-t{min-width:0}
 .contact-routes > div,.h-contact .h-split > div,.call .wrap > div{min-width:0}
 .contact-routes .button{overflow-wrap:anywhere;white-space:normal}
-.language-nav{order:2;display:flex;flex:none;gap:2px;align-items:center;border:1px solid var(--ink);padding:2px;font-family:var(--display);font-size:13px;font-weight:700;line-height:1}
+.language-nav{grid-column:3;grid-row:1;display:flex;gap:2px;align-items:center;border:1px solid var(--ink);padding:2px;font-family:var(--display);font-size:13px;font-weight:700;line-height:1}
 .language-nav a{min-height:44px;min-width:42px;padding-inline:8px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
 .language-nav a[aria-current]{background:var(--ink);color:var(--cream)}
 .language-nav a:not([aria-current]):hover{background:var(--blush);color:var(--ink)}
 
 html{scroll-padding-top:var(--site-header-height,112px)}
-@media(min-width:1021px){.top .wrap{gap:20px}.top .nav{gap:clamp(12px,1.35vw,22px)}}
-@media(max-width:1020px){.top .wrap{flex-wrap:wrap;gap:4px 16px}.language-nav{margin-left:auto}}
-@media(max-width:680px){.top .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 12px;padding-block:6px}.top .wrap .nav{grid-column:1/-1;grid-row:2;flex-wrap:wrap;gap:0 10px}.top .wrap .nav a{display:inline-flex;align-items:center;padding-block:4px;min-height:44px}.language-nav{grid-column:2;grid-row:1;justify-self:end;margin-left:0}}
+.top .nav{grid-column:2;grid-row:1;gap:clamp(10px,1.1vw,16px);letter-spacing:.09em}
+.top .brand span{min-width:0;overflow-wrap:anywhere;font-size:clamp(10px,1.04vw,12px);letter-spacing:.13em}
+@media(max-width:980px){.top .wrap{grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding-block:6px}.top .wrap .nav{grid-column:1/-1;grid-row:2;flex-wrap:wrap;gap:0 10px}.top .wrap .nav a{display:inline-flex;align-items:center;padding-block:4px;min-height:44px}.language-nav{grid-column:2;justify-self:end}}
 
-@media(max-width:640px){:is(h1,h2,h3,.call .big){overflow-wrap:anywhere;hyphens:auto}}
+main :is(h1,h2,h3,.call .big){hyphens:none;word-break:normal;overflow-wrap:break-word}
 .button{display:inline-flex;align-items:center;gap:14px;margin-top:28px;padding:16px 26px;background:var(--ink);color:var(--cream);text-decoration:none;font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.16em;text-transform:uppercase}
 .button:hover{background:var(--crimson);color:var(--cream)}
 .button .pc.sig{font-size:14px;background:var(--crimson)}

@@ -19,15 +19,16 @@
 
 /* hero */
 .h-hero{position:relative;min-height:calc(100svh - 120px);display:flex;align-items:center;overflow:hidden;padding:48px 0 96px}
-.h-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:clamp(32px,5vw,80px);align-items:center;position:relative;z-index:2}
-.h-title{font-family:var(--display);font-weight:700;font-size:clamp(40px,5.1vw,84px);line-height:.95;letter-spacing:-.015em;text-transform:uppercase;max-width:17ch;text-wrap:balance}
+.h-grid{display:grid;width:100%;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:clamp(32px,5vw,80px);align-items:center;position:relative;z-index:2}
+.h-copy{container-type:inline-size}
+.h-title{font-family:var(--display);font-weight:700;font-size:clamp(40px,5.1vw,84px);font-size:min(clamp(2.5rem,5.1vw,5.25rem),11cqi);line-height:1.08;letter-spacing:-.015em;text-transform:uppercase;text-wrap:balance}
 .h-title span{color:var(--crimson)}
 .h-lede{font-size:clamp(19px,.7vw + 14px,23px);line-height:1.6;max-width:42ch;margin-top:32px}
 .h-art img{width:100%;max-height:min(70vh,620px);object-fit:contain}
 .affil{max-width:520px}
 @media (max-width:860px){
   .h-hero{min-height:auto;padding-top:24px}
-  .h-grid{grid-template-columns:1fr}
+  .h-grid{grid-template-columns:minmax(0,1fr)}
   .h-art{order:-1;max-width:300px}
   .h-art img{max-height:340px}
 }
@@ -73,7 +74,10 @@
 /* contact */
 .h-contact{padding:clamp(96px,12vw,160px) 0;margin-top:clamp(88px,12vw,160px);background:var(--ink);color:var(--cream)}
 .h-contact a{color:var(--cream)}
-.h-big{font-family:var(--display);font-weight:700;font-size:clamp(32px,4vw,62px);line-height:1.22;letter-spacing:.025em;text-transform:uppercase;max-width:100%;overflow-wrap:anywhere;hyphens:manual}
+.h-big{font-family:var(--display);font-weight:700;font-size:clamp(32px,4vw,62px);line-height:1.22;letter-spacing:.025em;text-transform:uppercase;max-width:100%}
+/* Keep the Dutch contact heading's longest word inside its text column. */
+.h-contact:lang(nl) .h-split > div{container-type:inline-size}
+.h-big:lang(nl){font-size:min(clamp(2rem,4vw,3.875rem),9cqi)}
 .h-contact .button{background:var(--crimson);color:var(--cream)}
 .h-contact .button:hover{background:var(--cream);color:var(--ink)}
 .h-contact figure img{width:100%;background:var(--cream);border-radius:50%;aspect-ratio:1;object-fit:cover;max-width:420px;margin-left:auto}
