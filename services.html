@@ -39,6 +39,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@1,500&family=Figtree:wght@500;700&family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon">
+<link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://jarmakowicz.me/services.html">
+<link rel="alternate" hreflang="nl" href="https://jarmakowicz.me/nl/services.html">
+<link rel="alternate" hreflang="pl" href="https://jarmakowicz.me/pl/services.html">
+<link rel="alternate" hreflang="de" href="https://jarmakowicz.me/de/services.html">
+<link rel="alternate" hreflang="x-default" href="https://jarmakowicz.me/services.html">
+<meta property="og:locale" content="en_GB">
+<script src="/languages.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#offers">Skip to content</a>
@@ -54,6 +63,12 @@
       </svg>
       <span>Patryk<br>Jarmakowicz-Westphal</span>
     </a>
+    <nav class="language-nav" aria-label="Language">
+      <a href="/services.html" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+      <a href="/nl/services.html" hreflang="nl" lang="nl" aria-label="Nederlands">NL</a>
+      <a href="/pl/services.html" hreflang="pl" lang="pl" aria-label="Polski">PL</a>
+      <a href="/de/services.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+    </nav>
     <nav class="nav" aria-label="Main">
       <a href="index.html">Research</a>
       <a href="index.html#about">About</a>
@@ -162,7 +177,7 @@
       <div class="prose">
         <h2 id="why">Why work with me</h2>
         <p>I study what happens to people's expertise when AI enters their work, so I pay attention to who gains, who loses and what gets quietly lost.</p>
-        <p>Before my PhD I spent ten years building organisations and running projects, from founding an NGO and producing an 800-person conference to leading a €400,000 Erasmus+ project that put a European travel network online. I build things people can keep running after I've left. <a href="index.html#about">More about me</a> · <a href="Patryk-Jarmakowicz-Westphal-CV.pdf">CV (PDF)</a></p>
+        <p>Before my PhD I spent ten years building organisations and running projects, from founding an NGO and producing an 800-person conference to leading a €400,000 Erasmus+ project that put a European travel network online. I build things people can keep running after I've left. <a href="index.html#about">More about me</a> · <a href="Patryk-Jarmakowicz-Westphal-CV.pdf" hreflang="en">CV (PDF)</a></p>
       </div>
       <figure><img src="img/f3-figure-planning.jpg" alt="Poster-style drawing of a man arranging shapes into a plan on a board while a small robot hands him a piece" width="1400" height="1200"></figure>
     </div>
@@ -185,9 +200,14 @@
       <div>
         <p class="big" id="contact">Let's start with a call.</p>
         <p class="prose">Tell me a little about your work and where time gets lost, or what you'd like a talk or workshop to cover. Write in English, Polish, Dutch or German.</p>
-        <a class="button em" href="#contact" data-u="patryk" data-d="jarmakowicz.me" data-s="Working%20together%20on%20AI"><span class="pc sig"></span><span class="em-t">patryk [at] jarmakowicz [dot] me</span></a>
+        <dl class="contact-routes">
+          <div>
+            <dt id="business-enquiries">Business enquiries</dt>
+            <dd><a class="button em" href="#contact" data-u="patryk" data-d="jarmakowicz.me" data-s="Working%20together%20on%20AI" aria-labelledby="business-enquiries business-address"><span class="pc sig" aria-hidden="true"></span><span class="em-t" id="business-address">patryk [at] jarmakowicz [dot] me</span></a></dd>
+          </div>
+        </dl>
       </div>
-      <figure><img src="img/f2-figure-planet.jpg" alt="Poster-style drawing of a man waving from a small teal planet, a tiny robot beside him" width="1100" height="1400" style="max-width:340px;margin-left:auto"></figure>
+      <figure><img src="img/f2-figure-planet.jpg" alt="Poster-style drawing of a man waving from a small teal planet, a tiny robot beside him" width="1100" height="1400"></figure>
     </div>
   </section>
 </main>

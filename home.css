@@ -73,7 +73,7 @@
 /* contact */
 .h-contact{padding:clamp(96px,12vw,160px) 0;margin-top:clamp(88px,12vw,160px);background:var(--ink);color:var(--cream)}
 .h-contact a{color:var(--cream)}
-.h-big{font-family:var(--display);font-weight:700;font-size:clamp(40px,5.6vw,84px);line-height:.95;text-transform:uppercase;max-width:12ch}
+.h-big{font-family:var(--display);font-weight:700;font-size:clamp(32px,4vw,62px);line-height:1.22;letter-spacing:.025em;text-transform:uppercase;max-width:100%;overflow-wrap:anywhere;hyphens:manual}
 .h-contact .button{background:var(--crimson);color:var(--cream)}
 .h-contact .button:hover{background:var(--cream);color:var(--ink)}
 .h-contact figure img{width:100%;background:var(--cream);border-radius:50%;aspect-ratio:1;object-fit:cover;max-width:420px;margin-left:auto}

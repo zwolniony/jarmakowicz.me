@@ -19,7 +19,10 @@
 
   // Count-up for big numbers.
   var nums = [].slice.call(document.querySelectorAll('[data-count]'));
-  function fmt(n) { return n.toLocaleString('en-GB'); }
+  function fmt(n) {
+    var locale = {en: 'en-GB', nl: 'nl-NL', pl: 'pl-PL', de: 'de-DE'}[document.documentElement.lang] || 'en-GB';
+    return n.toLocaleString(locale);
+  }
   function run(el) {
     var end = +el.dataset.count, pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
     if (reduce) return;

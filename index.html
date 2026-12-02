@@ -33,6 +33,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@1,500&family=Figtree:wght@500;700&family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="home.css">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon">
+<link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://jarmakowicz.me/">
+<link rel="alternate" hreflang="nl" href="https://jarmakowicz.me/nl/">
+<link rel="alternate" hreflang="pl" href="https://jarmakowicz.me/pl/">
+<link rel="alternate" hreflang="de" href="https://jarmakowicz.me/de/">
+<link rel="alternate" hreflang="x-default" href="https://jarmakowicz.me/">
+<meta property="og:locale" content="en_GB">
+<script src="/languages.js" defer></script>
 </head>
 <body class="home">
 <a class="skip" href="#work">Skip to content</a>
@@ -48,6 +57,12 @@
       </svg>
       <span>Patryk<br>Jarmakowicz-Westphal</span>
     </a>
+    <nav class="language-nav" aria-label="Language">
+      <a href="/" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+      <a href="/nl/" hreflang="nl" lang="nl" aria-label="Nederlands">NL</a>
+      <a href="/pl/" hreflang="pl" lang="pl" aria-label="Polski">PL</a>
+      <a href="/de/" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+    </nav>
     <nav class="nav" aria-label="Main">
       <a href="#work">Research</a>
       <a href="#talks">Talks</a>
@@ -163,7 +178,7 @@
         <div><dt>Supervisors</dt><dd><a href="https://www.rsm.nl/people/dirk-deichmann/">Prof. dr. Dirk Deichmann</a><br><a href="https://www.rsm.nl/people/jana-retkowsky/">Dr. Jana Retkowsky</a></dd></div>
         <div><dt>Partners</dt><dd><a href="https://www.tudelft.nl/en/">TU Delft</a>, <a href="https://www.wur.nl/en.htm">Wageningen University</a> and growers' organisations</dd></div>
         <div><dt>Milestones</dt><dd>Ethics approval, May 2026 · First-year assessment passed, September 2026</dd></div>
-        <div><dt>Profiles</dt><dd><a href="https://orcid.org/0009-0005-6873-9500">ORCID</a> · <a href="https://www.rsm.nl/people/patryk-jarmakowicz-westphal/">RSM</a> · <a href="https://www.linkedin.com/in/patryk-jarmakowicz/">LinkedIn</a> · <a href="Patryk-Jarmakowicz-Westphal-CV-academic.pdf">Academic CV</a></dd></div>
+        <div><dt>Profiles</dt><dd><a href="https://orcid.org/0009-0005-6873-9500">ORCID</a> · <a href="https://www.rsm.nl/people/patryk-jarmakowicz-westphal/">RSM</a> · <a href="https://www.linkedin.com/in/patryk-jarmakowicz/">LinkedIn</a> · <a href="Patryk-Jarmakowicz-Westphal-CV-academic.pdf" hreflang="en">Academic CV</a></dd></div>
       </dl>
     </div>
   </section>
@@ -211,7 +226,7 @@
           <h2 id="about-h" class="h-h2">A researcher who has run things</h2>
           <p class="h-body">Before my PhD, I spent ten years building organisations, running projects and sitting at policy tables, in Poland, the Netherlands and Germany.</p>
           <p class="h-body">It taught me to turn a vague idea into a plan, a budget and a team, and to get it finished. My MSc thesis won RSM's Jo van Nunen Thesis Award. I work in English, Polish, Dutch and German.</p>
-          <p class="h-body"><a class="button" href="Patryk-Jarmakowicz-Westphal-CV-academic.pdf"><span class="pc sig"></span>Academic CV</a> <a class="cv-alt" href="Patryk-Jarmakowicz-Westphal-CV.pdf">or my project and business CV →</a></p>
+          <p class="h-body"><a class="button" href="Patryk-Jarmakowicz-Westphal-CV-academic.pdf" hreflang="en"><span class="pc sig"></span>Academic CV</a> <a class="cv-alt" href="Patryk-Jarmakowicz-Westphal-CV.pdf" hreflang="en">or my project and business CV →</a></p>
         </div>
       </div>
 
@@ -282,7 +297,7 @@
           <span class="pc sig" aria-hidden="true"></span>
           <p class="meta">2021–2025 · Researcher</p>
           <h3>Fieldwork before the PhD</h3>
-          <p>Interviews with Polish migrants in Rotterdam South for <a href="https://www.risbo.org/">Risbo</a>, and experiments for an NWO study on social networks.</p>
+          <p>Interviews with Polish migrants in Rotterdam South for <a href="https://www.risbo.nl/en">Risbo</a>, and experiments for an NWO study on social networks.</p>
         </li>
       </ul>
     </div>
@@ -293,7 +308,16 @@
       <div class="rv">
         <h2 id="contact-h" class="h-big">Working on something similar?</h2>
         <p class="h-body">I'm always glad to hear from researchers, growers and organisations thinking about AI at work. Write in English, Polish, Dutch or German.</p>
-        <a class="button em" href="#contact" data-u="patryk" data-d="jarmakowicz.me"><span class="pc sig"></span><span class="em-t">patryk [at] jarmakowicz [dot] me</span></a>
+        <dl class="contact-routes">
+          <div>
+            <dt id="academic-enquiries">Academic &amp; research enquiries</dt>
+            <dd><a class="button em" href="#contact" data-u="jarmakowicz" data-d="rsm.nl" aria-labelledby="academic-enquiries academic-address"><span class="pc sig" aria-hidden="true"></span><span class="em-t" id="academic-address">jarmakowicz [at] rsm [dot] nl</span></a></dd>
+          </div>
+          <div>
+            <dt id="business-enquiries">Business enquiries</dt>
+            <dd><a class="button em" href="#contact" data-u="patryk" data-d="jarmakowicz.me" aria-labelledby="business-enquiries business-address"><span class="pc sig" aria-hidden="true"></span><span class="em-t" id="business-address">patryk [at] jarmakowicz [dot] me</span></a></dd>
+          </div>
+        </dl>
       </div>
       <figure class="rv"><img src="img/04-handover.jpg" alt="" width="1600" height="1040"></figure>
     </div>
@@ -303,7 +327,7 @@
 <footer class="foot">
   <div class="wrap">
     <span>Patryk Jarmakowicz-Westphal · Rotterdam</span>
-    <span><a href="https://orcid.org/0009-0005-6873-9500">ORCID</a> · <a href="Patryk-Jarmakowicz-Westphal-CV-academic.pdf">Academic CV</a> · <a href="https://www.rsm.nl/people/patryk-jarmakowicz-westphal/">RSM profile</a> · <a href="https://www.linkedin.com/in/patryk-jarmakowicz/">LinkedIn</a> · <a href="services.html">Consulting on AI agents</a></span>
+    <span><a href="https://orcid.org/0009-0005-6873-9500">ORCID</a> · <a href="Patryk-Jarmakowicz-Westphal-CV-academic.pdf" hreflang="en">Academic CV</a> · <a href="https://www.rsm.nl/people/patryk-jarmakowicz-westphal/">RSM profile</a> · <a href="https://www.linkedin.com/in/patryk-jarmakowicz/">LinkedIn</a> · <a href="services.html">Consulting on AI agents</a></span>
   </div>
 </footer>
 
